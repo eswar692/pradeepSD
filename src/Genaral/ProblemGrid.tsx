@@ -33,60 +33,61 @@ export default function ProblemGrid() {
       desc: "EAre you facing challenges in your married life? Are frequent misunderstandings, family disputes, lack of communication, or relationship conflicts affecting your marriage? Pandith Tulsidas offers traditional astrology guidance for individuals experiencing marriage and family relationship difficulties. Whether you are facing delays in marriage, disagreements between husband and wife, family opposition, compatibility concerns, or separation-related challenges, you can seek personal guidance based on your situation. Every marriage goes through different phases, and understanding the root of a problem is an important step towards finding clarity. Get guidance to make thoughtful decisions and work towards a peaceful married life. Pandith Tulsidas provides individual attention and confidential consultations for your personal concerns. Take a positive step towards understanding your marriage and building a better future..",
       category: "Marriage",
     },
-    {
-      title: "Couple Relationship",
-      img: "https://i.pinimg.com/1200x/23/b9/96/23b996a26d6d44fe5f09d1088a03d229.jpg",
-      desc: "Traditional perspectives on compatibility, communication and harmony.",
-      category: "Relationships",
-    },
-    {
-      title: "Ex-Love Back",
-      img: "https://i.pinimg.com/736x/f4/c5/7f/f4c57fbf1ed43cc1d85aeb6f1f1358d0.jpg",
-      desc: "Personal guidance for past relationships and emotional concerns.",
-      category: "Love & Marriage",
-    },
-    {
-      title: "Marriage Problems",
-      img: "https://i.pinimg.com/736x/5a/9c/8d/5a9c8d78489a0a5ba184847f6de51cd6.jpg",
-      desc: "Guidance for marriage compatibility, communication and family harmony.",
-      category: "Marriage",
-    },
-    {
-      title: "Career Problems",
-      img: "https://i.pinimg.com/736x/e1/ee/13/e1ee1362c3fec8be876c5307e464aa90.jpg",
-      desc: "Traditional perspectives for career decisions and personal growth.",
-      category: "Personal Growth",
-    },
-    {
-      title: "Family Problems",
-      img: "https://i.pinimg.com/736x/13/7d/15/137d15a7980d2f593f41e3337c7852d9.jpg",
-      desc: "Supportive guidance for family relationships and misunderstandings.",
-      category: "Family",
-    },
-    {
-      title: "Positive Energy",
-      img: "https://i.pinimg.com/1200x/5b/93/15/5b931526bb9be389ee58a703c623a00b.jpg",
-      desc: "Traditional spiritual practices focused on positivity and inner peace.",
-      category: "Spiritual",
-    },
-    {
-      title: "Couples Guidance",
-      img: "https://i.pinimg.com/736x/da/50/b8/da50b8e0c642ca5cbc5f46304615dd15.jpg",
-      desc: "Guidance for couples seeking mutual understanding and harmony.",
-      category: "Relationships",
-    },
-    {
-      title: "Black Magic Removal",
-      img: "https://i.pinimg.com/1200x/35/67/5f/35675f87b2525d2f62d41bcabc9830d5.jpg",
-      desc: "Traditional spiritual practices, pujas and mantras for personal guidance.",
-      category: "Spiritual",
-    },
-    {
-      title: "Divorce & Marriage Guidance",
-      img: "https://i.pinimg.com/736x/e1/ee/1d/e1ee1db8fe6292204a6e01d7a06b65c0.jpg",
-      desc: "Traditional guidance for couples facing marital disagreements and separation concerns.",
-      category: "Marriage",
-    },
+  {
+    title: "Couple Relationship",
+    img: "https://i.pinimg.com/1200x/23/b9/96/23b996a26d6d44fe5f09d1088a03d229.jpg",
+    desc: "Every relationship goes through different phases of love, understanding and challenges. Get personal astrology guidance on relationship compatibility, emotional connections, communication gaps, trust issues and misunderstandings. Explore traditional perspectives to help build a stronger, more peaceful and harmonious relationship.",
+    category: "Relationships",
+  },
+  {
+    title: "Ex-Love Back",
+    img: "https://i.pinimg.com/736x/f4/c5/7f/f4c57fbf1ed43cc1d85aeb6f1f1358d0.jpg",
+    desc: "Experiencing emotional pain after a breakup or separation can be difficult. Receive compassionate personal guidance regarding past relationships, unresolved feelings, communication difficulties and emotional confusion. Explore traditional astrological perspectives to understand relationship situations and make thoughtful decisions about your future.",
+    category: "Love & Marriage",
+  },
+  {
+    title: "Marriage Problems",
+    img: "https://i.pinimg.com/736x/5a/9c/8d/5a9c8d78489a0a5ba184847f6de51cd6.jpg",
+    desc: "Marriage requires trust, patience, understanding and mutual respect. If you are experiencing frequent disagreements, compatibility concerns, communication gaps, family interference or emotional distance, receive personal astrology consultation and traditional guidance to better understand your marital situation and explore ways to improve harmony.",
+    category: "Marriage",
+  },
+  {
+    title: "Career Problems",
+    img: "https://i.pinimg.com/736x/e1/ee/13/e1ee1362c3fec8be876c5307e464aa90.jpg",
+    desc: "Career challenges can create uncertainty about professional growth and future opportunities. Whether you are facing workplace stress, job changes, business difficulties, financial uncertainty or career confusion, explore traditional astrological perspectives and receive personal guidance to help you evaluate your choices and move forward with greater confidence.",
+    category: "Personal Growth",
+  },
+  {
+    title: "Family Problems",
+    img: "https://i.pinimg.com/736x/13/7d/15/137d15a7980d2f593f41e3337c7852d9.jpg",
+    desc: "Family relationships are important for happiness and peace of mind. Misunderstandings, disagreements, generational differences, property-related tensions and communication problems can affect family harmony. Receive thoughtful personal guidance and traditional astrology consultation to understand family circumstances and explore peaceful ways to handle difficult situations.",
+    category: "Family",
+  },
+  {
+    title: "Positive Energy",
+    img: "https://i.pinimg.com/1200x/5b/93/15/5b931526bb9be389ee58a703c623a00b.jpg",
+    desc: "A peaceful mind and positive outlook can make a meaningful difference in everyday life. Explore traditional spiritual practices, meditation, prayers, pujas and mantra guidance for inner peace, emotional balance and personal well-being. Discover traditional perspectives that encourage positivity, self-reflection and a harmonious lifestyle.",
+    category: "Spiritual",
+  },
+  {
+    title: "Couples Guidance",
+    img: "https://i.pinimg.com/736x/da/50/b8/da50b8e0c642ca5cbc5f46304615dd15.jpg",
+    desc: "Strong relationships grow through understanding, patience and meaningful communication. If you and your partner are experiencing misunderstandings, trust concerns, emotional distance or recurring disagreements, receive personal consultation and traditional astrology guidance to explore compatibility, strengthen mutual understanding and work towards a healthier relationship.",
+    category: "Relationships",
+  },
+  {
+    title: "Black Magic Removal",
+    img: "https://i.pinimg.com/1200x/35/67/5f/35675f87b2525d2f62d41bcabc9830d5.jpg",
+    desc: "If you have spiritual concerns or feel troubled by negative experiences, receive a respectful and confidential consultation. Explore traditional spiritual beliefs, prayers, pujas and mantra practices for peace of mind and personal well-being. Every concern is approached with care, sensitivity and respect for individual beliefs and traditions.",
+    category: "Spiritual",
+  },
+  {
+    title: "Divorce & Marriage Guidance",
+    img: "https://i.pinimg.com/736x/e1/ee/1d/e1ee1db8fe6292204a6e01d7a06b65c0.jpg",
+    desc: "Marital disagreements and separation concerns can be emotionally challenging for both partners and families. Receive personal astrology consultation regarding compatibility, ongoing conflicts, communication difficulties and important relationship decisions. Explore traditional perspectives while considering your emotional well-being, personal circumstances and the best way forward.",
+    category: "Marriage",
+  },
+
   ];
 
   const categories = [

@@ -1,6 +1,9 @@
 export const phone_number = "16476436414"
 export const whatsapp_number = "16476436414"
 
+export const visble_phone_number = "+1 64764 36414"
+export const visble_whatsapp_number = "+1 64764 36414"
+
 export const business_name = "Pandith Thulsidas"
 export const person_name = "Pandith Thulsidas"
 

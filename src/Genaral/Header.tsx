@@ -21,7 +21,7 @@ import { createPortal } from "react-dom";
 import "flag-icons/css/flag-icons.min.css";
 
 const logo =
-  "https://i.pinimg.com/736x/ab/3e/f5/ab3ef57a43e0415268e9b50b0e36be49.jpg";
+  "logo.png";
 
 const navItems = [
   { name: "Home", path: "/" },
@@ -127,7 +127,7 @@ const Header = () => {
               <div className="relative shrink-0">
                 <div className="absolute -inset-[3px] rounded-[20px] bg-gradient-to-br from-[#FFD98A] via-[#E8A317] to-[#B87408]" />
 
-                <div className="relative rounded-[17px] border border-[#FBF5E9]/40 bg-[#FBF5E9] p-1.5 shadow-[0_8px_24px_rgba(0,0,0,0.35)]">
+                <div className="relative rounded-[17px] border border-[#FBF5E9]/40 bg-[#FBF5E9] p-1 shadow-[0_8px_24px_rgba(0,0,0,0.35)]">
                   <img
                     src={logo}
                     alt={`${business_name} Logo`}

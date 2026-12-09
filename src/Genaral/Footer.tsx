@@ -16,6 +16,8 @@ import {
   business_name,
   person_name,
   phone_number,
+  visble_phone_number,
+  visble_whatsapp_number,
   whatsapp_number,
 } from "./secret";
 
@@ -322,7 +324,7 @@ export default function Footer() {
                   </p>
 
                   <p className="mt-1 montserrat text-sm font-semibold text-[#FFF1D2] group-hover:text-[#E8BD68]">
-                    {phone_number}
+                    {visble_phone_number}
                   </p>
 
                 </div>
@@ -350,7 +352,7 @@ export default function Footer() {
                   </p>
 
                   <p className="mt-1 montserrat text-sm font-semibold text-[#FFF1D2] group-hover:text-[#E8BD68]">
-                     {whatsapp_number}
+                     {visble_whatsapp_number}
                   </p>
 
                 </div>

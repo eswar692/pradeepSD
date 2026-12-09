@@ -4,7 +4,6 @@ import {
   BookOpen,
   Heart,
   Sparkles,
-  Star,
   ShieldCheck,
   ArrowDown,
 } from "lucide-react";
@@ -277,91 +276,312 @@ export default function About() {
                   <span className="h-1.5 w-1.5 rotate-45 bg-[#E8BD68]" />
                 </div>
 
-                {/* STORY */}
-                <div className="mt-8 space-y-5 open-sans text-sm leading-8 text-[#D3C1B5] md:text-[15px]">
+               
 
-                  <p>
-                    Astrologer{" "}
-                    <span className="font-bold text-[#E8BD68]">
-                      {person_name}
-                    </span>{" "}
-                    is a spiritual guide offering traditional astrology and
-                    personalized guidance for people seeking greater clarity
-                    in important areas of life.
-                  </p>
+{/* EXPANDED ABOUT STORY */}
 
-                  <p>
-                    Through years of learning and experience,{" "}
-                    <span className="font-semibold text-[#E8BD68]">
-                      {person_name}
-                    </span>{" "}
-                    works with individuals to understand their concerns and
-                    provide guidance based on traditional astrological and
-                    spiritual practices.
-                  </p>
+<div className="mt-8 space-y-7 open-sans text-sm leading-8 text-[#D3C1B5] md:text-[15px] md:leading-9">
 
-                  <p>
-                    Consultations may cover areas such as relationships,
-                    marriage, family matters, career, business, Vastu and
-                    other personal concerns.
-                  </p>
+  {/* INTRODUCTION */}
+  <div>
+    <h3 className="mb-3 text-xl font-bold text-[#FFF1D2] md:text-2xl">
+      A Journey Into Traditional Astrology
+    </h3>
 
-                  <p>
-                    The focus is on listening carefully to each person's
-                    situation and providing thoughtful, personalized guidance
-                    in a respectful and supportive environment.
-                  </p>
+    <p>
+      <span className="font-bold text-[#E8BD68]">
+        {person_name}
+      </span>{" "}
+      is dedicated to traditional astrology consultation and
+      spiritual guidance, offering individuals an opportunity
+      to explore important questions and concerns in their
+      personal lives. Astrology has long been a part of
+      traditional knowledge and cultural practices, providing
+      people with a framework through which they explore
+      planetary influences, personal experiences and different
+      stages of life.
+    </p>
 
-                </div>
+    <p className="mt-4">
+      Through{" "}
+      <span className="font-bold text-[#E8BD68]">
+        {business_name}
+      </span>
+      , the focus is on combining traditional astrological
+      perspectives with personal attention, thoughtful
+      communication and an understanding of individual
+      circumstances. Every person has a different journey,
+      different expectations and different challenges.
+      Therefore, every consultation deserves an attentive
+      and respectful approach.
+    </p>
+  </div>
 
-                {/* HIGHLIGHTS */}
-                <div className="mt-10 grid grid-cols-1 gap-4 sm:grid-cols-3">
+  {/* OUR PHILOSOPHY */}
+  <div className="border-l-2 border-[#D09A39]/50 pl-5">
+    <h3 className="mb-3 text-lg font-bold text-[#E8BD68] md:text-xl">
+      Our Philosophy & Approach
+    </h3>
 
-                  {[
-                    {
-                      title: "Traditional",
-                      desc: "Astrological approach",
-                      icon: <Star className="h-4 w-4 text-[#E8BD68]" />,
-                    },
-                    {
-                      title: "Personal",
-                      desc: "Individual attention",
-                      icon: <Heart className="h-4 w-4 text-[#E8BD68]" />,
-                    },
-                    {
-                      title: "Supportive",
-                      desc: "Guidance with care",
-                      icon: <Sparkles className="h-4 w-4 text-[#E8BD68]" />,
-                    },
-                  ].map((item, index) => (
-                    <motion.div
-                      key={item.title}
-                      initial={{ opacity: 0, y: 30 }}
-                      whileInView={{ opacity: 1, y: 0 }}
-                      viewport={viewportSettings}
-                      transition={{
-                        duration: 0.6,
-                        delay: index * 0.12,
-                        ease: "easeOut",
-                      }}
-                      whileHover={{ y: -5 }}
-                      className="rounded-2xl border border-[#D09A39]/20 bg-[#100A14]/40 p-4 transition-colors hover:border-[#D09A39]/50"
-                    >
-                      <div className="flex h-9 w-9 items-center justify-center rounded-xl border border-[#D09A39]/20 bg-[#D09A39]/10">
-                        {item.icon}
-                      </div>
+    <p>
+      We believe that meaningful guidance begins with listening.
+      Understanding a person's concerns, personal background
+      and expectations is an important part of every consultation.
+      Rather than treating every situation in the same way,
+      our approach emphasizes individual attention and
+      traditional perspectives relevant to each person's
+      circumstances.
+    </p>
 
-                      <p className="mt-4 text-xs font-bold text-[#FFF1D2]">
-                        {item.title}
-                      </p>
+    <p className="mt-4">
+      Our philosophy is built around respect, patience,
+      confidentiality and clear communication. People should
+      feel comfortable discussing their concerns and asking
+      questions without fear of judgment. We aim to provide
+      a welcoming consultation experience where individuals
+      can explore their concerns and consider their options
+      with greater understanding.
+    </p>
+  </div>
 
-                      <p className="mt-1 text-[11px] leading-5 text-[#B9A38A]">
-                        {item.desc}
-                      </p>
-                    </motion.div>
-                  ))}
+  {/* LOVE & RELATIONSHIP */}
+  <div>
+    <h3 className="mb-3 text-lg font-bold text-[#E8BD68] md:text-xl">
+      Love, Relationships & Emotional Concerns
+    </h3>
 
-                </div>
+    <p>
+      Relationships are an important part of human life.
+      Love, trust, emotional connection and mutual understanding
+      help create meaningful relationships, but misunderstandings,
+      communication difficulties and changing circumstances
+      can sometimes create challenges between partners.
+    </p>
+
+    <p className="mt-4">
+      Individuals experiencing relationship confusion, separation,
+      emotional distance, compatibility concerns or difficulties
+      with their partners may seek personal astrology consultation.
+      Through traditional astrological perspectives, we help
+      individuals explore relationship-related questions,
+      understand their circumstances and reflect on possible
+      ways forward.
+    </p>
+
+    <p className="mt-4">
+      Our consultations also address concerns relating to past
+      relationships, new relationships, love marriage and
+      relationship compatibility. Every situation is different,
+      and our approach is to understand each concern with
+      sensitivity, care and respect.
+    </p>
+  </div>
+
+  {/* MARRIAGE */}
+  <div>
+    <h3 className="mb-3 text-lg font-bold text-[#E8BD68] md:text-xl">
+      Marriage Compatibility & Family Life
+    </h3>
+
+    <p>
+      Marriage represents an important commitment involving
+      understanding, responsibility, trust and cooperation.
+      Couples may experience different challenges throughout
+      their married lives, including disagreements, family
+      interference, communication gaps, compatibility concerns
+      and emotional misunderstandings.
+    </p>
+
+    <p className="mt-4">
+      Traditional astrology consultation can offer perspectives
+      on marriage compatibility, horoscope matching, marital
+      concerns and important relationship decisions. Individuals
+      seeking guidance before marriage or during difficult
+      periods of married life can discuss their circumstances
+      through a personal consultation.
+    </p>
+
+    <p className="mt-4">
+      We also understand that family relationships can be
+      complicated. Our approach is to listen carefully,
+      understand different perspectives and offer thoughtful
+      guidance while encouraging mutual respect and healthy
+      communication.
+    </p>
+  </div>
+
+  {/* FAMILY */}
+  <div>
+    <h3 className="mb-3 text-lg font-bold text-[#E8BD68] md:text-xl">
+      Family Relationships & Personal Matters
+    </h3>
+
+    <p>
+      Family is an important foundation in many people's lives.
+      Differences in opinions, financial responsibilities,
+      misunderstandings and generational differences can
+      sometimes affect relationships between family members.
+      These circumstances may create emotional pressure
+      and uncertainty.
+    </p>
+
+    <p className="mt-4">
+      Through individual consultation, people can discuss
+      family-related concerns, relationship difficulties,
+      household disagreements and other personal matters.
+      Our objective is to understand the situation and provide
+      traditional perspectives in a supportive and respectful
+      environment.
+    </p>
+  </div>
+
+  {/* CAREER */}
+  <div>
+    <h3 className="mb-3 text-lg font-bold text-[#E8BD68] md:text-xl">
+      Career, Business & Financial Guidance
+    </h3>
+
+    <p>
+      Professional life brings different responsibilities,
+      decisions and expectations. Individuals may experience
+      uncertainty regarding career opportunities, employment,
+      business development, financial planning and professional
+      growth.
+    </p>
+
+    <p className="mt-4">
+      Traditional astrology consultation offers another
+      perspective for people who wish to explore career-related
+      and business-related questions. Discussions may include
+      professional changes, business decisions, financial
+      concerns, workplace challenges and future aspirations.
+    </p>
+
+    <p className="mt-4">
+      We believe that personal decisions should be approached
+      thoughtfully. Astrology consultation can be considered
+      alongside practical planning, informed decision-making
+      and professional advice where appropriate.
+    </p>
+  </div>
+
+  {/* SPIRITUAL */}
+  <div>
+    <h3 className="mb-3 text-lg font-bold text-[#E8BD68] md:text-xl">
+      Spiritual Knowledge & Traditional Practices
+    </h3>
+
+    <p>
+      Spirituality and traditional practices have an important
+      place in many cultures. People often explore spiritual
+      knowledge as a way of connecting with their traditions,
+      reflecting on their lives and finding personal peace.
+    </p>
+
+    <p className="mt-4">
+      Depending on individual interests and beliefs,
+      consultations may include discussions about traditional
+      prayers, pujas, mantras, Vastu principles, spiritual
+      practices and related cultural traditions.
+    </p>
+
+    <p className="mt-4">
+      Every person's beliefs and spiritual preferences deserve
+      respect. Our approach is to provide guidance in a way
+      that considers individual values, traditions and
+      personal comfort.
+    </p>
+  </div>
+
+  {/* ALL RELIGIONS */}
+  <div className="rounded-2xl border border-[#D09A39]/20 bg-[#100A14]/50 p-5 sm:p-7">
+    <h3 className="mb-4 text-lg font-bold text-[#E8BD68] md:text-xl">
+      Guidance With Respect For Every Community
+    </h3>
+
+    <p>
+      We welcome people from Hindu, Muslim, Christian and
+      all other communities. We understand that people come
+      from different cultural backgrounds and hold different
+      personal beliefs and traditions.
+    </p>
+
+    <p className="mt-4">
+      Every individual deserves to be treated with dignity,
+      understanding and equal respect. Our consultation
+      approach is based on listening to personal concerns,
+      understanding individual expectations and maintaining
+      a welcoming environment for everyone.
+    </p>
+
+    <p className="mt-4">
+      We believe that respect and understanding should always
+      come before differences in background, culture or
+      personal beliefs.
+    </p>
+  </div>
+
+  {/* PERSONAL CONSULTATION */}
+  <div>
+    <h3 className="mb-3 text-lg font-bold text-[#E8BD68] md:text-xl">
+      Personal Attention & Confidential Consultation
+    </h3>
+
+    <p>
+      Every consultation is an opportunity to understand
+      an individual's concerns in greater detail. We recognize
+      that personal matters can sometimes be difficult to
+      discuss, which is why a respectful and comfortable
+      communication experience is important.
+    </p>
+
+    <p className="mt-4">
+      Our approach emphasizes listening, understanding
+      individual circumstances and discussing relevant
+      traditional astrological perspectives. We value
+      confidentiality and aim to handle personal discussions
+      with sensitivity and discretion.
+    </p>
+  </div>
+
+  {/* OUR COMMITMENT */}
+  <div className="border-t border-[#D09A39]/20 pt-7">
+    <h3 className="mb-3 text-xl font-bold text-[#FFF1D2] md:text-2xl">
+      Our Commitment To Every Individual
+    </h3>
+
+    <p>
+      At{" "}
+      <span className="font-bold text-[#E8BD68]">
+        {business_name}
+      </span>
+      , our purpose is to make traditional astrology
+      consultation accessible to people seeking personal
+      guidance and spiritual perspectives. We value every
+      conversation and believe that each individual deserves
+      attention, understanding and a respectful approach.
+    </p>
+
+    <p className="mt-4">
+      Whether your concerns relate to love, marriage,
+      relationships, family, career, business or spirituality,
+      we welcome the opportunity to understand your situation
+      and discuss traditional perspectives that may help
+      you reflect on your circumstances.
+    </p>
+
+    <p className="mt-4">
+      Our commitment is rooted in traditional knowledge,
+      meaningful communication, personal attention and
+      respect for every individual. We believe that guidance
+      should encourage understanding, thoughtful decisions
+      and a positive approach towards life's challenges.
+    </p>
+  </div>
+
+</div>
+
+
 
                 {/* BOTTOM QUOTE */}
                 <motion.div

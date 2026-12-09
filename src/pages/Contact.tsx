@@ -19,6 +19,8 @@ import {
   business_name,
   phone_number,
   whatsapp_number,
+  visble_whatsapp_number,
+  visble_phone_number,
 } from "../Genaral/secret";
 
 export default function Contact() {
@@ -221,7 +223,7 @@ export default function Contact() {
                     </p>
 
                     <p className="mt-1 break-all text-sm font-bold text-[#FFF1D2]">
-                      {phone_number}
+                     {visble_phone_number}
                     </p>
 
                   </div>
@@ -251,7 +253,7 @@ export default function Contact() {
                     </p>
 
                     <p className="mt-1 break-all text-sm font-bold text-[#FFF1D2]">
-                      {whatsapp_number}
+                      {visble_whatsapp_number}
                     </p>
 
                   </div>

@@ -26,6 +26,9 @@ import { business_name, person_name, phone_number, whatsapp_number } from "../Ge
 import ProblemGrid from "../Genaral/ProblemGrid";
 import { Link } from "react-router-dom";
 import ImageCarousel from "../Genaral/MainCarousel";
+import AllReligion from "../Genaral/AllReligion";
+import AstrologyVideo from "../Genaral/AstrologyVideo";
+
 
 const Home = () => {
   return (
@@ -40,13 +43,14 @@ const Home = () => {
 >
       <ImageCarousel/>
       <Carousel />
-      {/* <KannadaAstrologer/> */}
-      {/* <GurujiVideo/> */}
-      
+     
+      <AllReligion/>
       <ProblemGrid/>
+      
       
         {/* <GoogleMapSection/> */}
       <CardCarousel />
+      <AstrologyVideo/>
       <Problems />
       <AboutAstrologer />
       <AstrologyServices />
