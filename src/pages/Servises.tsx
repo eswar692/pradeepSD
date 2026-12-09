@@ -18,52 +18,58 @@ import {
 } from "../Genaral/secret";
 
 const services = [
-  {
+  { id:"love",
     name: "Love Problems",
     short: "Love & Relationships",
-    desc: "Guidance for lost love, misunderstandings, emotional concerns, and building healthier relationships.",
+    desc: "Are you facing difficulties in your love life or relationship? Do misunderstandings, family opposition, or communication gaps create distance between you and your loved one? Pandith Tulsidas offers traditional astrology guidance for people experiencing love and relationship challenges. Whether you are facing one-sided love, breakup situations, family objections to love marriage, or relationship conflicts, you can seek personal guidance based on your concerns. Every relationship has its own challenges, and understanding the situation is an important first step. Get guidance to find clarity, improve communication, and make thoughtful decisions about your future. Pandith Tulsidas provides individual attention and confidential consultations to help you understand your relationship concerns. Take the first step towards clarity and a better understanding of your love life.",
     img: "https://images.unsplash.com/photo-1516589178581-6cd7833ae3b2?auto=format&fit=crop&w=900&q=85",
     number: "01",
+    
   },
   {
+     id:"marriage",
+    
     name: "Marriage Issues",
     short: "Marriage Guidance",
-    desc: "Traditional guidance for compatibility, communication, married-life concerns, and relationship harmony.",
+    desc: "Are you facing challenges in your married life? Are frequent misunderstandings, family disputes, lack of communication, or relationship conflicts affecting your marriage? Pandith Tulsidas offers traditional astrology guidance for individuals experiencing marriage and family relationship difficulties. Whether you are facing delays in marriage, disagreements between husband and wife, family opposition, compatibility concerns, or separation-related challenges, you can seek personal guidance based on your situation. Every marriage goes through different phases, and understanding the root of a problem is an important step towards finding clarity. Get guidance to make thoughtful decisions and work towards a peaceful married life. Pandith Tulsidas provides individual attention and confidential consultations for your personal concerns. Take a positive step towards understanding your marriage and building a better future.",
     img: "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=900&q=85",
     number: "02",
   },
-  {
+  { id:"court",
     name: "Court Cases",
     short: "Legal Matters",
-    desc: "Traditional astrological guidance for people navigating legal concerns, disputes, and difficult situations.",
+    desc: "Are you facing difficulties due to ongoing court cases or legal disputes? Are property disputes, family matters, financial disagreements, or other legal issues causing stress and uncertainty in your life? Pandith Tulsidas offers traditional astrology guidance to individuals experiencing challenges related to court cases and legal matters. Whether you are dealing with pending cases, property disputes, family court matters, or prolonged legal conflicts, you can approach Pandith Tulsidas for personalized spiritual guidance. He will help you understand your situation through traditional astrological practices and guide you towards a positive outlook. If you are worried about delays, uncertainty, or repeated obstacles in your legal matters, seek personal consultation and guidance. Pandith Tulsidas is here to listen to your concerns and provide traditional spiritual support. Take a step towards clarity and peace of mind.",
     img: "https://images.unsplash.com/photo-1589829545856-d10d557cf95f?auto=format&fit=crop&w=900&q=85",
     number: "03",
   },
-  {
+  { 
+    id:"finance",
     name: "Finance Problems",
     short: "Financial Guidance",
-    desc: "Guidance for financial decisions, business concerns, investments, and working toward greater stability.",
+    desc: "Are you facing financial difficulties, debts, business losses, or unexpected money-related problems? Are financial struggles affecting your peace of mind and family life? Pandith Tulsidas offers traditional astrology guidance for individuals experiencing financial challenges. Whether you are dealing with increasing debts, business setbacks, financial instability, loan-related stress, or difficulties in managing money, you can seek personalized spiritual guidance based on your concerns. Through traditional astrological practices, Pandith Tulsidas helps you understand your situation and find clarity about possible ways forward. If financial obstacles are creating uncertainty in your life, seek personal consultation and guidance. Every financial situation is different, and making informed decisions is important. Take a positive step towards financial clarity, confidence, and peace of mind.",
     img: "https://images.unsplash.com/photo-1579621970563-ebec7560ff3e?auto=format&fit=crop&w=900&q=85",
     number: "04",
   },
   {
+  
     name: "Education Guidance",
     short: "Education & Studies",
-    desc: "Personalized guidance for students seeking better focus, confidence, educational direction, and higher studies.",
+    desc: "Are you facing difficulties in your education or struggling to achieve your academic goals? Are poor concentration, lack of confidence, examination stress, or repeated setbacks affecting your studies? Pandith Tulsidas offers traditional astrology guidance for students experiencing educational challenges. Whether you are facing difficulties in remembering lessons, focusing on studies, choosing the right career path, or preparing for important examinations, you can seek personalized spiritual guidance. If educational obstacles are creating stress and uncertainty about your future, Pandith Tulsidas provides individual attention and traditional astrological guidance based on your concerns. Understanding your challenges and staying focused on your goals are important steps towards progress. Take a positive step towards building confidence, improving your approach to studies, and working towards a brighter future.",
     img: "https://images.unsplash.com/photo-1427504494785-3a9ca7044f45?auto=format&fit=crop&w=900&q=85",
     number: "05",
   },
   {
     name: "Career Growth",
     short: "Career Guidance",
-    desc: "Guidance for career decisions, job opportunities, professional growth, workplace challenges, and new directions.",
+    desc: "Are you facing obstacles in your career or struggling to achieve professional success? Are you experiencing delays in promotions, job opportunities, workplace challenges, or business growth? Pandith Tulsidas offers traditional astrology guidance for individuals seeking clarity and direction in their professional lives. Whether you are searching for a new job, facing career setbacks, experiencing workplace conflicts, planning a career change, or hoping to advance professionally, you can seek personalized spiritual guidance based on your concerns. Through traditional astrological practices, Pandith Tulsidas helps you understand your career-related concerns and explore a positive path forward. Get guidance to build confidence, overcome uncertainty, and make thoughtful career decisions. Take a positive step towards a brighter professional future with Pandith Tulsidas.",
     img: "https://images.unsplash.com/photo-1521737711867-e3b97375f902?auto=format&fit=crop&w=900&q=85",
     number: "06",
   },
   {
+    id:"future",
     name: "Future Predictions",
     short: "Horoscope Reading",
-    desc: "Personalized horoscope readings offering traditional insights into important areas and future possibilities.",
+    desc: "Are you curious about what the future holds for you? Do you want clarity about your career, marriage, relationships, finances, family life, and personal growth? Pandith Tulsidas offers traditional astrology consultations to help you understand different aspects of your life through astrological guidance. Whether you are facing uncertainty about important decisions, wondering about upcoming opportunities, or looking for direction during challenging times, you can seek personalized future predictions based on your concerns. Traditional astrology can offer insights into planetary positions, horoscope details, and possible life trends. Get guidance to better understand potential opportunities and challenges ahead. Pandith Tulsidas provides individual attention and confidential consultations to help you approach your future with greater confidence and clarity. Take a step towards understanding your life journey and planning your future thoughtfully.",
     img: "https://images.unsplash.com/photo-1534796636912-3b95b3ab5986?auto=format&fit=crop&w=900&q=85",
     number: "07",
   },
@@ -320,6 +326,7 @@ export default function Services() {
 
             {services.map((service, index) => (
               <motion.article
+                id={service.id}
                 key={service.name}
                 initial={{
                   opacity: 0,

@@ -24,13 +24,13 @@ export default function ProblemGrid() {
     {
       title: "Relationship Problems",
       img: "https://i.pinimg.com/736x/11/5a/5f/115a5f10cdbbb9904526dbd79aa908b7.jpg",
-      desc: "Traditional guidance for relationship concerns, communication and mutual understanding.",
+      desc: "Are you facing difficulties in your love life or relationship? Do misunderstandings, family opposition, or communication gaps create distance between you and your loved one? Pandith Tulsidas offers traditional astrology guidance for people experiencing love and relationship challenges. Whether you are facing one-sided love, breakup situations, family objections to love marriage, or relationship conflicts, you can seek personal guidance based on your concerns. Every relationship has its own challenges, and understanding the situation is an important first step. Get guidance to find clarity, improve communication, and make thoughtful decisions about your future. Pandith Tulsidas provides individual attention and confidential consultations to help you understand your relationship concerns. Take the first step towards clarity and a better understanding of your love life.",
       category: "Relationships",
     },
     {
       title: "Wife & Husband Problems",
       img: "https://i.pinimg.com/736x/27/a5/a0/27a5a0f81bfd441e0a620c5354be7df5.jpg",
-      desc: "Explore guidance for trust, emotional connection and family relationships.",
+      desc: "EAre you facing challenges in your married life? Are frequent misunderstandings, family disputes, lack of communication, or relationship conflicts affecting your marriage? Pandith Tulsidas offers traditional astrology guidance for individuals experiencing marriage and family relationship difficulties. Whether you are facing delays in marriage, disagreements between husband and wife, family opposition, compatibility concerns, or separation-related challenges, you can seek personal guidance based on your situation. Every marriage goes through different phases, and understanding the root of a problem is an important step towards finding clarity. Get guidance to make thoughtful decisions and work towards a peaceful married life. Pandith Tulsidas provides individual attention and confidential consultations for your personal concerns. Take a positive step towards understanding your marriage and building a better future..",
       category: "Marriage",
     },
     {

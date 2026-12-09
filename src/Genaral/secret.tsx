@@ -9,3 +9,4 @@ export const email_address = "";
 export const address = "";
 export const instagram_handle = "";
 export const google_maps_url = "https://pandiththulsidas.com"
+export const website = "https://pandiththulsidas.com"

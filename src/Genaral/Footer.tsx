@@ -128,7 +128,7 @@ export default function Footer() {
               </a>
 
               <a
-                href={`https://wa.me/91${cleanWhatsapp}`}
+                href={`https://wa.me/${cleanWhatsapp}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="flex items-center justify-center gap-2 rounded-full border border-[#D09A39]/45 bg-[#D09A39]/5 px-7 py-3.5 montserrat text-xs font-bold text-[#E8BD68] transition-all duration-300 hover:bg-[#D09A39]/15 hover:border-[#E8BD68]"
@@ -331,7 +331,7 @@ export default function Footer() {
 
               {/* WHATSAPP */}
               <a
-                href={`https://wa.me/91${cleanWhatsapp}`}
+                href={`https://wa.me/${cleanWhatsapp}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="group flex items-center gap-3 rounded-2xl border border-[#D09A39]/20 bg-gradient-to-br from-[#38202D] to-[#211421] p-3.5 shadow-[0_5px_20px_rgba(0,0,0,0.2)] transition-all duration-300 hover:-translate-y-1 hover:border-[#D09A39]/55 hover:shadow-lg"
@@ -350,7 +350,7 @@ export default function Footer() {
                   </p>
 
                   <p className="mt-1 montserrat text-sm font-semibold text-[#FFF1D2] group-hover:text-[#E8BD68]">
-                    +91 {whatsapp_number}
+                     {whatsapp_number}
                   </p>
 
                 </div>

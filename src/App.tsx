@@ -8,6 +8,7 @@ import Footer from "./Genaral/Footer";
 import CallToAction from "./Genaral/CallToAction";
 import PrivacyPolicy from "./pages/Privacy-policy";
 import { GTranslateProvider } from 'react-gtranslate';
+import ServicePage from "./pages/ServicePages/ServicePage";
 
 const App = () => {
   return (
@@ -26,6 +27,10 @@ const App = () => {
         <Route path="/contact" element={<Contact />} />
         <Route path="/privacy-policy" element={<PrivacyPolicy />} />
         <Route path="*" element={<Home />} />
+         <Route
+          path="/services/:slug"
+          element={<ServicePage />}
+        />
       </Routes>
 
       {/* <Footer /> */}

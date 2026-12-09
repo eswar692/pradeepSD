@@ -25,6 +25,7 @@ import CardCarousel from "../Genaral/CardsCarousel";
 import { business_name, person_name, phone_number, whatsapp_number } from "../Genaral/secret";
 import ProblemGrid from "../Genaral/ProblemGrid";
 import { Link } from "react-router-dom";
+import ImageCarousel from "../Genaral/MainCarousel";
 
 const Home = () => {
   return (
@@ -37,6 +38,7 @@ const Home = () => {
     to-[#641C50]
   "
 >
+      <ImageCarousel/>
       <Carousel />
       {/* <KannadaAstrologer/> */}
       {/* <GurujiVideo/> */}
@@ -1697,7 +1699,7 @@ export function HomeLastDesign() {
               </a>
 
               <a
-                href={`https://wa.me/91${String(whatsapp_number).replace(/\D/g, "")}`}
+                href={`https://wa.me/${whatsapp_number})}`}
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex items-center justify-center gap-3 px-7 py-4 rounded-xl border border-[#D09A39]/50 bg-gradient-to-br from-[#38202D] to-[#211421] text-[#E8BD68] montserrat font-bold hover:bg-[#54263C] hover:border-[#E8BD68] hover:-translate-y-1 transition-all duration-300"
