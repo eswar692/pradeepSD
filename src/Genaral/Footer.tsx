@@ -14,10 +14,12 @@ import useInViewOnce from "./InView";
 
 import {
   business_name,
+  domain,
   person_name,
   phone_number,
   visble_phone_number,
   visble_whatsapp_number,
+  website,
   whatsapp_number,
 } from "./secret";
 
@@ -433,13 +435,13 @@ export default function Footer() {
           </p>
 
           <a
-            href="https://pandiththulsidas.com"
+            href={`${website}`}
             target="_blank"
             rel="noopener noreferrer"
             className="group flex items-center gap-1 text-[10px] text-[#A99A9F] transition-colors hover:text-[#E8BD68] md:text-xs"
           >
 
-            pandiththulsidas.com
+            {domain}
 
             <ArrowUpRight className="h-3.5 w-3.5 transition-transform group-hover:-translate-y-0.5 group-hover:translate-x-0.5" />
 

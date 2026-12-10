@@ -11,5 +11,5 @@ export const email_address = "";
 
 export const address = "";
 export const instagram_handle = "";
-export const google_maps_url = "https://baghawatimahamantrikhaastrologer.com/"
 export const website = "https://baghawatimahamantrikhaastrologer.com/"
+export const domain = "baghawatimahamantrikhaastrologer.com"
