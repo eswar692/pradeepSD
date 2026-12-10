@@ -15,7 +15,7 @@ const App = () => {
 
    <GTranslateProvider
       defaultLanguage="en"
-      languages={['en', 'fr','nl', 'es', 'hi']} 
+      languages={['en', "ta"]} 
       detectBrowserLanguage={false}>
         <BodyTranslate/>
     <div>
