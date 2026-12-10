@@ -21,7 +21,7 @@ import { createPortal } from "react-dom";
 import "flag-icons/css/flag-icons.min.css";
 
 const logo =
-  "logo.png";
+  "https://i.pinimg.com/736x/05/7d/c4/057dc49e1f1b21e363f5cd2c227d1b8e.jpg";
 
 const navItems = [
   { name: "Home", path: "/" },
