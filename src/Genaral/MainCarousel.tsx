@@ -10,28 +10,39 @@ import {
 const carouselImages = [
   {
     id: 1,
-    image: "/Astrology Love Back Services Banner.png",
+    image: "Cosmic Astrology Consultation Banner-7.png",
     title: "Image One",
   },
   {
     id: 2,
-    image: "/Astrology Love Solutions Poster.png",
+    image: "Emerald Zodiac Astrology Banner-6.png",
     title: "Image Two",
   },
   {
     id: 3,
-    image: "/Black Magic Removal Specialist Banner.png",
+    image: "Golden Astrology Consultation Banner-5.png",
     title: "Image Three",
   },
   {
     id: 4,
-    image: "/Cosmic Numerology and Astrology Banner.png",
+    image: "Mystical Astrology Consultation Banner-4.png",
     title: "Image Four",
   },
   {
     id: 5,
-    image: "/Mystical Palmistry & Astrology Poster.png",
+    image: "Astrology Consultation_ Love and Guidance-2.png",
     title: "Image Five",
+  },
+   {
+    id: 6,
+    image: "public/Baghawati Astrology Consultation Banner-1.png",
+    title: "Image Six",
+  },
+  
+   {
+    id: 7,
+    image: "public/Mystical Astrologer Temple Advertisement.png",
+    title: "Image Seven",
   }
 ];
 
