@@ -3,8 +3,8 @@ import { Play, Sparkles } from "lucide-react";
 
 const AstrologyVideo = () => {
   return (
-    <section className="bg-[#faf8f3] px-4 py-10 sm:py-14">
-      <div className="mx-auto max-w-5xl">
+    <section className="">
+      <div className="bg-indigo-200 p-2">
 
         {/* Heading */}
         <div className="mb-6 text-center">
@@ -24,10 +24,10 @@ const AstrologyVideo = () => {
         </div>
 
         {/* Video */}
-        <div className="mx-auto max-w-2xl overflow-hidden rounded-2xl border border-[#c9a45b]/30 bg-black shadow-xl">
+        <div className=" ">
 
           <video
-            className="aspect-video w-full object-contain"
+            className=" w-full object-contain"
             controls
             playsInline
             preload="metadata"
