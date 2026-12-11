@@ -34,7 +34,7 @@ const AstrologyVideo = () => {
             poster=""
           >
             <source
-              src="pradeep.mp4"
+              src="https://pub-02c0705016db460f9cc2b2d959ce2051.r2.dev/pradeep.mp4"
               type=""
               
             />
