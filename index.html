@@ -91,33 +91,12 @@
       content="https://i.pinimg.com/1200x/25/fa/d2/25fad28281962fea4c9ced45d62cc8d7.jpg"
     />
 
-    <!-- Google Analytics / Google Ads -->
-    <!-- Add your actual Google tag ID here before enabling tracking -->
-
-    <!-- Google Conversion Event Helper -->
-    <script>
-      function gtagSendEvent(url) {
-        if (typeof window.gtag !== "function") {
-          if (typeof url === "string") {
-            window.location.href = url;
-          }
-          return false;
-        }
-
-        const callback = function () {
-          if (typeof url === "string") {
-            window.location.href = url;
-          }
-        };
-
-        window.gtag("event", "conversion_event_contact", {
-          event_callback: callback,
-          event_timeout: 2000,
-        });
-
-        return false;
-      }
-    </script>
+    <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-MQ4TRJPJ"></script>
+<script>
+  window.dataLayer = window.dataLayer || [];
+  function gtag(){dataLayer.push(arguments);}
+  gtag('js', new Date());
+</script>
 
   </head>
 
